@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetAmigo - Pet Shop & Clínica Veterinária</title>
+    
+    <!-- CSS Local -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho / Menu -->
+    <header class="main-header">
+        <div class="container logo-nav">
+            <a href="#" class="logo">🐾 Pet<span>Amigo</span></a>
+            <nav class="nav-menu">
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#contato" class="btn-cta small">Agendar Visita</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção de Destaque (Hero) -->
+    <section class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>O cuidado e carinho que seu melhor amigo merece.</h1>
+                <p>Um ambiente acolhedor com profissionais qualificados para dar banho, tosar e cuidar da saúde do seu pet.</p>
+                <div class="hero-ctas">
+                    <a href="#contato" class="btn-cta">Agende um Horário</a>
+                    <a href="#servicos" class="btn-secondary">Ver Serviços</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <img src="imagens/a.jpg" alt="Cachorro feliz olhando para cima" class="hero-img">
+                <div class="hero-badge">⭐ Nota 4.9 no Google</div>
+                
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre e Indicadores -->
+    <section id="sobre" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Quem Somos</h2>
+                    <p>Fundada com o propósito de ser o segundo lar do seu animal de estimação, a PetAconchego une medicina veterinária de ponta com técnicas de manejo positivo. Nosso espaço foi planejado para minimizar o estresse e maximizar o bem-estar de cães e gatos.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>+5k</h3>
+                        <p>Pets Atendidos</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>8</h3>
+                        <p>Anos de Experiência</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>100%</h3>
+                        <p>Amor e Dedicação</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Serviços -->
+    <section id="servicos" class="services-section">
+        <div class="container">
+            <h2 class="section-title">Nossos Serviços</h2>
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="card-img-wrapper">
+                        <img src="imagens/b.jpg" alt="Banho e Tosa">
+                    </div>
+                    <div class="card-content">
+                        <h3>Banho & Tosa</h3>
+                        <p>Estética completa com produtos hipoalergênicos e secagem silenciosa.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="card-img-wrapper">
+                        <img src="imagens/c.jpg" alt="Clínica Veterinária">
+                    </div>
+                    <div class="card-content">
+                        <h3>Consultas e Vacinas</h3>
+                        <p>Atendimento preventivo e acompanhamento com veterinários especialistas.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="card-img-wrapper">
+                        <img src="imagens/d.jpg" alt="Hotel Canino">
+                    </div>
+                    <div class="card-content">
+                        <h3>Hotel & Creche</h3>
+                        <p>Atividades recreativas e monitoramento para o seu pet gastar energia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section id="contato" class="contact-section">
+        <div class="container contact-max-width">
+            <h2>Fale Conosco</h2>
+            <p class="contact-subtitle">Preencha o formulário abaixo. Nossa equipe responderá em até 1 hora!</p>
+            
+            <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Nome do Tutor</label>
+                    <input type="text" id="name" name="name" placeholder="Digite seu nome completo">
+                    <span class="error-message" id="nameError">O nome é obrigatório.</span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="Ex: seuemail@dominio.com">
+                    <span class="error-message" id="emailError">Insira um e-mail válido.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="petType">Tipo do Pet</label>
+                    <select id="petType" name="petType">
+                        <option value="">Selecione...</option>
+                        <option value="dog">Cachorro</option>
+                        <option value="cat">Gato</option>
+                        <option value="other">Outro</option>
+                    </select>
+                    <span class="error-message" id="petError">Selecione o tipo do seu pet.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Mensagem / Dúvida</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Como podemos ajudar você e seu pet?"></textarea>
+                    <span class="error-message" id="msgError">Escreva uma breve mensagem.</span>
+                </div>
+
+                <button type="submit" class="btn-cta full-width">Enviar Mensagem</button>
+            </form>
+            <div id="successMessage" class="success-box hidden">
+                🎉 Mensagem enviada com sucesso! Entraremos em contato em breve.
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="main-footer">
+        <div class="container text-center">
+            <p>&copy; 2026 PetAmigo. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Local -->
+    <script src="script.js"></script>
+</body>
+</html>
+
